@@ -1,0 +1,6 @@
+{
+  "name": "Pulp Quality Parameter Portal",
+  "description": "An industrial data entry and automation dashboard for pulp quality parameters. Import, parse, and match raw Excel/CSV data using AI, identify missing values, and export logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
